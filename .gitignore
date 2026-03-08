@@ -30,3 +30,6 @@ __pycache__/
 
 # Test outputs
 *.log
+
+# Temporary files
+.tmp/

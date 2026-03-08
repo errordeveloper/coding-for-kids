@@ -1,0 +1,7 @@
+# Enable --- as slide separator (presenterm uses <!-- end_slide --> by default)
+options:
+  end_slide_shorthand: true
+
+# Image protocol (for future enhancements)
+defaults:
+  image_protocol: auto

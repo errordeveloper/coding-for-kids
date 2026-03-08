@@ -1,6 +1,6 @@
 # Software Engineering for Kids: Terminal Presentation
 
-A live, interactive terminal-based presentation about software engineering designed for 9-10 year olds. Built with [Maaslalani's slides](https://github.com/maaslalani/slides) featuring live code execution, animations, and hands-on debugging demos.
+A live, interactive terminal-based presentation about software engineering designed for 9-10 year olds. Built with [presenterm](https://github.com/mfontanini/presenterm) featuring live code execution, animations, and hands-on debugging demos.
 
 ## 🎯 Presentation Overview
 
@@ -27,7 +27,7 @@ A live, interactive terminal-based presentation about software engineering desig
 
 **Required:**
 - Terminal (Mac/Linux/WSL)
-- [slides](https://github.com/maaslalani/slides) presentation tool
+- [presenterm](https://github.com/mfontanini/presenterm) presentation tool
 - Python 3
 
 **Optional (for enhanced effects):**
@@ -54,13 +54,13 @@ direnv allow  # Loads environment when you cd into directory
 
 #### Option B: Manual Installation
 
-1. **Install slides:**
+1. **Install presenterm:**
    ```bash
    # Using Homebrew (Mac)
-   brew install slides
+   brew install presenterm
 
-   # OR using Go
-   go install github.com/maaslalani/slides@latest
+   # OR using Cargo
+   cargo install presenterm
    ```
 
 2. **Install optional tools:**
@@ -82,7 +82,7 @@ direnv allow  # Loads environment when you cd into directory
 
 Or manually:
 ```bash
-slides presentation.md
+presenterm presentation.md
 ```
 
 ## 🎮 Controls
@@ -175,13 +175,13 @@ This teaches:
 
 ## 🔧 Troubleshooting
 
-### Slides won't start:
+### Presenterm won't start:
 ```bash
-# Check if slides is installed
-which slides
+# Check if presenterm is installed
+which presenterm
 
 # Install if missing
-brew install slides
+brew install presenterm
 ```
 
 ### Python demos don't work:
@@ -200,7 +200,7 @@ brew install lolcat
 ```
 
 ### Code execution (Ctrl+E) not working:
-- Make sure you're using `slides` not another presentation tool
+- Make sure you're using `presenterm` not another presentation tool
 - Check that scripts are executable: `ls -la examples/`
 - Try running scripts manually: `python3 examples/hello.py`
 
@@ -259,7 +259,7 @@ Feel free to use, modify, and share this presentation for educational purposes!
 ## 🙏 Credits
 
 Built with:
-- [slides by Maaslalani](https://github.com/maaslalani/slides) - Terminal presentation framework
+- [presenterm](https://github.com/mfontanini/presenterm) - Modern terminal presentation framework
 - Python - Example code
 - lolcat - Rainbow effects
 - Love for teaching kids about technology ❤️

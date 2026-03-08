@@ -16,7 +16,7 @@
         devShells.default = pkgs.mkShell {
           buildInputs = with pkgs; [
             # Required
-            slides           # Terminal presentation framework
+            presenterm       # Modern terminal presentation framework
             python3          # For Python examples
 
             # Optional but recommended
@@ -32,7 +32,7 @@
             echo "🚀 Software Engineering for Kids - Presentation Environment"
             echo ""
             echo "Available commands:"
-            echo "  slides presentation.md  - Run the presentation"
+            echo "  presenterm presentation.md  - Run the presentation"
             echo "  ./scripts/run_presentation.sh - Run with setup checks"
             echo ""
             echo "Testing examples:"
@@ -53,7 +53,7 @@
           src = ./.;
 
           buildInputs = with pkgs; [
-            slides
+            presenterm
             python3
             lolcat
           ];
@@ -66,7 +66,7 @@
             cat > $out/bin/present-for-kids <<EOF
             #!/bin/sh
             cd $out/share/presentation
-            ${pkgs.slides}/bin/slides presentation.md
+            ${pkgs.presenterm}/bin/presenterm presentation.md
             EOF
             chmod +x $out/bin/present-for-kids
           '';

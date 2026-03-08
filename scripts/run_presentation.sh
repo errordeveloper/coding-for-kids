@@ -22,14 +22,14 @@ fi
 # Check for required tools
 echo "Checking for required tools..."
 
-# Check for slides
-if ! command -v slides &> /dev/null; then
-    echo -e "${RED}Error: 'slides' is not installed!${NC}"
+# Check for presenterm
+if ! command -v presenterm &> /dev/null; then
+    echo -e "${RED}Error: 'presenterm' is not installed!${NC}"
     echo ""
     echo "Install with:"
-    echo "  brew install slides"
+    echo "  brew install presenterm"
     echo "  OR"
-    echo "  go install github.com/maaslalani/slides@latest"
+    echo "  cargo install presenterm"
     exit 1
 fi
 
@@ -69,4 +69,4 @@ echo "Starting presentation in 3 seconds..."
 sleep 3
 
 # Launch the presentation
-slides presentation.md
+presenterm --config-file .presenterm.yaml presentation.md

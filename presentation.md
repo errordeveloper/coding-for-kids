@@ -1,8 +1,7 @@
 ---
-theme: ./theme.json
+title: Welcome to the Secret World of CODE!
+sub_title: Software Engineering for Kids
 author: Software Engineering for Kids
-date: 2026
-paging: %d / %d
 ---
 
 # Welcome to the Secret World of CODE! 🚀
@@ -17,12 +16,12 @@ paging: %d / %d
 ║    ╚██████╗╚██████╔╝██████╔╝███████╗                     ║
 ║     ╚═════╝ ╚═════╝ ╚═════╝ ╚══════╝                     ║
 ║                                                          ║
-║    ██╗    ██╗ ██████╗ ██████╗ ██╗     ██████╗           ║
-║    ██║    ██║██╔═══██╗██╔══██╗██║     ██╔══██╗          ║
-║    ██║ █╗ ██║██║   ██║██████╔╝██║     ██║  ██║          ║
-║    ██║███╗██║██║   ██║██╔══██╗██║     ██║  ██║          ║
-║    ╚███╔███╔╝╚██████╔╝██║  ██║███████╗██████╔╝          ║
-║     ╚══╝╚══╝  ╚═════╝ ╚═╝  ╚═╝╚══════╝╚═════╝           ║
+║    ██╗    ██╗ ██████╗ ██████╗ ██╗     ██████╗            ║
+║    ██║    ██║██╔═══██╗██╔══██╗██║     ██╔══██╗           ║
+║    ██║ █╗ ██║██║   ██║██████╔╝██║     ██║  ██║           ║
+║    ██║███╗██║██║   ██║██╔══██╗██║     ██║  ██║           ║
+║    ╚███╔███╔╝╚██████╔╝██║  ██║███████╗██████╔╝           ║
+║     ╚══╝╚══╝  ╚═════╝ ╚═╝  ╚═╝╚══════╝╚═════╝            ║
 ║                                                          ║
 ║         ✨ Where Instructions Become Magic ✨            ║
 ║                                                          ║
@@ -34,12 +33,12 @@ paging: %d / %d
 # What We'll Discover Today
 
 ```
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃  🔍  What real code looks like              ┃
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  🔍  What real code looks like             ┃
 ┃  🐛  Code detective work (debugging!)      ┃
-┃  🛠️   Secret tools engineers use            ┃
+┃  🛠️  Secret tools engineers use            ┃
 ┃  🎉  How YOU can start coding!             ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 ```
 
 **Let's go on an adventure!**
@@ -74,7 +73,7 @@ Code is like a **recipe for computers**
 
 This is Python - a popular coding language!
 
-```bash
+```bash +exec
 python3 examples/hello.py
 ```
 
@@ -88,7 +87,7 @@ This is Bash - it tells computers to do tasks automatically!
 
 Like a robot doing chores for you! 🤖
 
-```bash
+```bash +exec +pty
 bash examples/robot_tasks.sh
 ```
 
@@ -104,7 +103,7 @@ Press **Ctrl+E** to see the robot work!
 ╰─────────────────╯  ╰─────────────────╯  ╰─────────────────╯
 
 ╭─────────────────╮  ╭─────────────────╮  ╭─────────────────╮
-│  🎵 Music       │  │  🤖 Smart Home  │  │  🚗 Self-Driving│
+│  🎵 Music       │  │  🤖 Smart Home  │  │  🚗 Cars        │
 ╰─────────────────╯  ╰─────────────────╯  ╰─────────────────╯
 ```
 
@@ -121,7 +120,7 @@ Press **Ctrl+E** to see the robot work!
         ║                            ║
         ║         👁️  👁️             ║
         ║           👃               ║
-        ║          👄                ║
+        ║           👄               ║
         ║                            ║
         ║     🎩 Mystery Solver      ║
         ║     🔎 Bug Hunter          ║
@@ -144,7 +143,7 @@ Someone wrote code for a rocket launch animation...
 
 Let's run it and see what happens:
 
-```bash
+```bash +exec +pty
 python3 examples/rocket_launch_buggy.py
 ```
 
@@ -156,7 +155,7 @@ Press **Ctrl+E** - what looks wrong?
 
 ```
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃  ① ▶️  RUN IT                        ┃
+┃  ① ▶️  RUN IT                       ┃
 ┃     See what happens                ┃
 ┃                                     ┃
 ┃  ② 🔍 FIND THE CLUE                 ┃
@@ -236,7 +235,7 @@ for frame in frames:
 
 Watch the fixed version:
 
-```bash
+```bash +exec +pty
 python3 examples/rocket_launch_fixed.py
 ```
 
@@ -249,14 +248,14 @@ Press **Ctrl+E** - Much better! ✅
 Now that it works, let's make it AWESOME!
 
 ```
-┌─────────────────────────────────┐
+┌───────────────────────────────┐
 │  ▁▂▃▄▅▆▇█ UPGRADE! █▇▆▅▄▃▂▁   │
-│                                 │
-│  More frames = Smoother! 🎬    │
-└─────────────────────────────────┘
+│                               │
+│  More frames = Smoother! 🎬   │
+└───────────────────────────────┘
 ```
 
-```bash
+```bash +exec +pty
 python3 examples/rocket_launch_fancy.py
 ```
 
@@ -267,16 +266,16 @@ Press **Ctrl+E** to see the super rocket!
 # Real Engineers Debug ALL THE TIME! 💯
 
 ```
-╔════════════════════════════════════════╗
+╔═══════════════════════════════════════╗
 ║         🌟 BUGS ARE NORMAL! 🌟        ║
-╠════════════════════════════════════════╣
-║                                        ║
+╠═══════════════════════════════════════╣
+║                                       ║
 ║  ✓ Pros fix bugs every day            ║
 ║  ✓ Mistakes = Learning                ║
 ║  ✓ Debugging = Puzzle solving         ║
 ║  ✓ Every fix = Getting smarter        ║
-║                                        ║
-╚════════════════════════════════════════╝
+║                                       ║
+╚═══════════════════════════════════════╝
 ```
 
 **You're already thinking like an engineer!** 🧠
@@ -287,7 +286,7 @@ Press **Ctrl+E** to see the super rocket!
 
 ```
 ╭━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╮
-┃  ⚙️  ENGINEER'S TOOLBOX ⚙️         ┃
+┃  ⚙️  ENGINEER'S TOOLBOX ⚙️        ┃
 ╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯
 ```
 
@@ -299,7 +298,7 @@ Let's see the tools engineers use every day!
 
 ```
 ┌──────────────────────────────────────┐
-│  ⌨️  COMMAND CENTER ACTIVATED  ⌨️     │
+│  ⌨️  COMMAND CENTER ACTIVATED  ⌨️    │
 └──────────────────────────────────────┘
 ```
 
@@ -307,7 +306,7 @@ This is YOUR command center!
 
 Try these commands:
 
-```bash
+```bash +exec
 echo "🎮 pwd - Shows where you are"
 pwd
 echo ""
@@ -347,19 +346,19 @@ Engineers work in TEAMS!
 
 ```
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃  🤖 AI Assistant                     ┃
+┃  🤖 AI Assistant                    ┃
 ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
-┃                                      ┃
+┃                                     ┃
 ┃  You: What does time.sleep(0.5) do? ┃
-┃                                      ┃
-┃  AI: ⚡ It pauses for half a second! ┃
-┃      Useful for animations.          ┃
-┃                                      ┃
+┃                                     ┃
+┃  AI: ⚡ It pauses for half a second!┃
+┃      Useful for animations.         ┃
+┃                                     ┃
 ┃  You: How to move rocket up screen? ┃
-┃                                      ┃
-┃  AI: 💡 Print empty lines first!     ┃
-┃      Like: print("\n" * 5)           ┃
-┃                                      ┃
+┃                                     ┃
+┃  AI: 💡 Print empty lines first!    ┃
+┃      Like: print("\n" * 5)          ┃
+┃                                     ┃
 ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 ```
 
@@ -372,7 +371,7 @@ Engineers work in TEAMS!
 ```
 ╭──────────────────────────────────────────╮
 │  📝 VS Code                              │
-│     ▸ Write code (like Word for code!)  │
+│     ▸ Write code (like Word for code!)   │
 ├──────────────────────────────────────────┤
 │  🌐 Browser DevTools                     │
 │     ▸ See how websites work              │
@@ -400,8 +399,8 @@ Engineers work in TEAMS!
 │  👥 → Work together better          │
 │  🚀 → Build amazing things          │
 │                                     │
-│  ▸ You don't need to be a genius!  │
-│  ▸ Tools do the heavy lifting      │
+│  ▸ You don't need to be a genius!   │
+│  ▸ Tools do the heavy lifting       │
 └─────────────────────────────────────┘
 ```
 
@@ -454,29 +453,29 @@ Engineers work in TEAMS!
 # Where to Start Learning! 📚
 
 ```
-╔═════════════════════════════════════════════════╗
-║  🎯 FOR BEGINNERS (YOUR AGE!)                   ║
-╠═════════════════════════════════════════════════╣
-║                                                 ║
-║  🎨 Scratch (scratch.mit.edu)                   ║
+╔════════════════════════════════════════════════╗
+║  🎯 FOR BEGINNERS (YOUR AGE!)                  ║
+╠════════════════════════════════════════════════╣
+║                                                ║
+║  🎨 Scratch (scratch.mit.edu)                  ║
 ║     ▸ Drag & drop coding                       ║
 ║     ▸ Make games & animations                  ║
-║                                                 ║
-║  🎮 Code.org                                    ║
+║                                                ║
+║  🎮 Code.org                                   ║
 ║     ▸ Fun games teach code                     ║
 ║     ▸ Hour of Code challenges                  ║
-║                                                 ║
-║  🐍 Python for Kids                             ║
+║                                                ║
+║  🐍 Python for Kids                            ║
 ║     ▸ Real programming made easy               ║
 ║     ▸ Build actual programs                    ║
-║                                                 ║
-╠═════════════════════════════════════════════════╣
-║  💡 REMEMBER:                                   ║
+║                                                ║
+╠════════════════════════════════════════════════╣
+║  💡 REMEMBER:                                  ║
 ║     ▸ Start small                              ║
 ║     ▸ Mistakes are OK!                         ║
 ║     ▸ Build what YOU think is cool             ║
 ║     ▸ Have fun! 🎉                             ║
-╚═════════════════════════════════════════════════╝
+╚════════════════════════════════════════════════╝
 ```
 
 ---
@@ -499,17 +498,17 @@ Engineers work in TEAMS!
 # Questions? 🤔
 
 ```
-╔══════════════════════════════════════════╗
-║      💬 ASK ME ANYTHING! 💬              ║
-╠══════════════════════════════════════════╣
-║                                          ║
+╔═════════════════════════════════════════╗
+║      💬 ASK ME ANYTHING! 💬             ║
+╠═════════════════════════════════════════╣
+║                                         ║
 ║  ❓ What was your favorite part?        ║
-║                                          ║
+║                                         ║
 ║  ❓ What do you want to build?          ║
-║                                          ║
+║                                         ║
 ║  ❓ Questions about engineering?        ║
-║                                          ║
-╚══════════════════════════════════════════╝
+║                                         ║
+╚═════════════════════════════════════════╝
 ```
 
 ---
